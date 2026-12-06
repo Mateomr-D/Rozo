@@ -59,8 +59,6 @@ public class Parqueadero {
     // Método para registrar y asignar vehículos
     public static void registrarVehiculo() {
 
-        System.out.println("\n--- REGISTRO DE VEHICULO ---");
-
         System.out.print("Ingrese la placa del vehículo: ");
         String placa = teclado.nextLine().trim().toUpperCase();
 
@@ -116,8 +114,8 @@ public class Parqueadero {
         }
 
         // Convertir las posiciones a índices de Java
-        int f = fila - 1;
-        int c = columna - 1;
+        int f = fila - 2;
+        int c = columna - 3;
 
         // Verificar si el espacio está libre
         if (parqueadero[f][c] == 'L') {
@@ -159,5 +157,6 @@ public class Parqueadero {
         System.out.println("La suma de " + digito1 + " y " + digito2 + " es: " + suma);
 
         teclado.close();
+        System.out.println("Parqueadero funcionando");
     }
 }
