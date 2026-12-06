@@ -28,6 +28,7 @@ public class Parqueadero {
         int opcion;
 
         do {
+            System.out.println("Ensayo de de conflicos de merge");
             System.out.println("\n================================");
             System.out.println("       SISTEMA PARQUEADERO");
             System.out.println("================================");
@@ -147,6 +148,15 @@ public class Parqueadero {
         inicializarParqueadero();
 
         menu();
+
+        //suma de dos digitos 
+        System.out.println("\n--- SUMA DE DOS DIGITOS ---");
+        System.out.print("Ingrese el primer dígito: ");
+        int digito1 = teclado.nextInt();
+        System.out.print("Ingrese el segundo dígito: ");
+        int digito2 = teclado.nextInt();
+        int suma = digito1 + digito2;
+        System.out.println("La suma de " + digito1 + " y " + digito2 + " es: " + suma);
 
         teclado.close();
     }
