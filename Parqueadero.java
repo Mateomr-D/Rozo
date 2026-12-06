@@ -155,7 +155,16 @@ public class Parqueadero {
         int digito2 = teclado.nextInt();
         int suma = digito1 + digito2;
         System.out.println("La suma de " + digito1 + " y " + digito2 + " es: " + suma);
-
+        
+        // resta de dos digitos
+        System.out.println("\n--- RESTA DE DOS DIGITOS ---");   
+        System.out.print("Ingrese el primer dígito: ");
+        int digito3 = teclado.nextInt();
+        System.out.print("Ingrese el segundo dígito: ");
+        int digito4 = teclado.nextInt();
+        int resta = digito3 - digito4;
+        System.out.println("La resta de " + digito3 + " y " + digito4 + " es: " + resta);
+        
         teclado.close();
         System.out.println("Parqueadero funcionando");
     }
